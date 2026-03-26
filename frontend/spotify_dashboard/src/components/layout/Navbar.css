@@ -1,0 +1,135 @@
+.navbar-container {
+  margin: 0;
+  height: 100vh;
+  width: 90px;
+  background: transparent;
+  padding: 10px;
+  box-sizing: border-box;
+  transition: width 0.3s ease;
+}
+
+.navbar {
+  height: 100%;
+  background-color: var(--accent-bg);
+  border-radius: 8px;
+
+  font-size: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  padding: 0 10px;
+
+}
+
+.navbar-container-expanded {
+  width: 220px;
+}
+
+.hamburger-menu {
+  color: var(--text);
+  padding: 15px 12px 12px;
+  cursor: pointer;
+  position: relative;
+  width: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-left: 0;
+  transition: margin-left 0.3s ease;
+}
+
+.navbar-container-expanded .hamburger-menu {
+  margin-left: 130px;
+  /* expanded width (220) - padding (20) - hamburger width (50) - navbar padding (20) - some breathing room */
+}
+
+.divider {
+  width: 100%;
+  border-bottom: 2px solid white;
+  box-sizing: border-box;
+  margin-bottom: 15px;
+}
+
+.nav-links {
+  width: 100%;
+  font-size: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  align-items: flex-start;
+  /* Centers items horizontally*/
+  justify-items: center;
+  height: 100%;
+  cursor: pointer;
+}
+
+.nav-icon {
+  width: 25px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.nav-item {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  width: 100%;
+  position: relative;
+  border-radius: 8px;
+  box-sizing: border-box;
+  transition: background-color 0.3s ease-in-out, color 0.3s ease-in-out;
+}
+
+.nav-label {
+  font-size: 18px;
+  font-weight: 600;
+  margin-left: 4px;
+  opacity: 0;
+
+  color: var(--text);
+  transform: translateX(-8px);
+  transition: opacity 0.2s ease-in-out, transform 0.3s ease-in-out;
+}
+
+.navbar-container-expanded .nav-label {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.nav-item:hover {
+  background-color: var(--accent-hover);
+  border-radius: 8px;
+  color: #EBEBEB;
+}
+
+.nav-tooltip {
+  position: absolute;
+  left: calc(100% + 14px);
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  padding: 6px 12px;
+  border-radius: 8px;
+
+  background-color: var(--accent-card);
+  color: var(--text);
+  font-size: 18px;
+  font-weight: 600;
+
+  transition: opacity 0.3s ease-in-out;
+  z-index: 9999;
+}
+
+.nav-item:hover .nav-tooltip {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.navbar-container-expanded .nav-tooltip {
+  display: none;
+}
+

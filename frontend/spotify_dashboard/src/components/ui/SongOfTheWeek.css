@@ -1,0 +1,73 @@
+.song-card {
+  position: relative;
+  display: flex;
+  gap: 32px;
+  width: fit-content;
+  padding: 16px;
+  box-sizing: border-box;
+  border-radius: 8px;
+  background: linear-gradient(125deg, var(--accent-bg) 60%, #32275d 100%);
+}
+
+.song-card-label {
+  position: absolute;
+  left: 16px;
+  top: 16px;
+  padding: 5px 10px;
+  background-color: var(--accent-light-purple);
+  border-radius: 16px;
+  color: var(--text-purple);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.song-card-image {
+  height: 250px;
+  width: 250px;
+}
+
+.song-card-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 16px 0;
+}
+
+.card-artist-info {
+  font-size: 18px;
+  color: var(--text-accent)
+}
+
+.song-metric-container {
+  display: flex;
+  width: fit-content;
+  gap: 16px;
+  flex-direction: row;
+  align-items: top;
+  justify-content: space-between;
+  padding-right: 10px;
+}
+
+.song-metric-label {
+  font-size: 16px;
+  color: var(--text-accent);
+  font-weight: 500;
+}
+
+.song-metric-value {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.play-now {
+  font-size: 18px;
+  color: var(--text-purple);
+  padding: 8px 24px;
+  border-radius: 8px;
+  outline: none;
+  background-color: var(--accent-light-purple);
+  border: none;
+  cursor: pointer;
+}
+

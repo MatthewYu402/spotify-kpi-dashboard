@@ -1,0 +1,86 @@
+.topbar-container {
+  height: 75px;
+  width: 100%;
+  padding: 10px 10px 10px 0px;
+  background: transparent;
+  box-sizing: border-box;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  box-sizing: border-box;
+
+  height: 100%;
+  width: 100%;
+  border-radius: 8px;
+  background-color: var(--accent-bg);
+}
+.topbar-left {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+/* Right side of top-bar*/
+.topbar-right {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 20px;
+}
+
+.search-icon {
+  opacity: 0.8;
+}
+
+.search-bar-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  border-radius: 8px;
+  box-shadow: none;
+  padding: 3px 15px;
+  background-color: var(--accent-search);
+  border: 1px solid transparent;
+  transition: border-color 0.2s ease-in-out;
+}
+
+.search-input {
+  border: none;
+  outline: none;
+  background: transparent;
+  padding: 10px 10px;
+  border: 1px solid transparent;
+}
+
+.search-bar-container:focus-within {
+  border-color: var(--accent-purple);
+}
+
+.bell-icon {
+  color: var(--text);
+  opacity: 0.8;
+  transition: opacity 0.2s ease-in-out;
+  cursor: pointer;
+}
+
+.gear-icon {
+  color: var(--text);
+  opacity: 0.8;
+  transition: opacity 0.2s ease-in-out;
+  cursor: pointer;
+}
+
+
+.bell-icon:hover {
+  opacity: 1;
+}
+
+.gear-icon:hover {
+  opacity: 1;
+}
+
+
+

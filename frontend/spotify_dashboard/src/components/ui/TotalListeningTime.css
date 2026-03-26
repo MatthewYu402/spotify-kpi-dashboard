@@ -1,0 +1,56 @@
+.listening-card {
+  position: relative;
+  width: 100%;
+  padding: 24px;
+  border-radius: 8px;
+  box-sizing: border-box;
+  background: linear-gradient(125deg, var(--accent-bg) 60%, #32275d 100%);
+}
+
+.card-label {
+  font-weight: 600;
+  color: var(--accent-light-purple);
+}
+
+.stat-value {
+  color: var(--text);
+  font-size: 100px;
+  font-weight: 700;
+  white-space: nowrap;
+  line-height: 1;
+}
+
+.stat-unit {
+  color: var(--text);
+  font-size: 32px;
+  margin-left: 4px;
+}
+
+/* Footer */
+.listening-footer {
+  position: absolute;
+  bottom: 24px;
+  left: 24px;
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+}
+
+.footer-label {
+  font-size: 16px;
+  color: var(--text-accent);
+}
+
+.footer-value {
+  color: var(--accent-light-purple);
+  font-weight: 700;
+}
+
+.chart-icon {
+  position: absolute;
+  color: var(--accent-purple);
+  opacity: 0.8;
+  font-size: 24px;
+  right: 32px;
+  bottom: 32px;
+}
